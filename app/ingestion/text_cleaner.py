@@ -1,6 +1,6 @@
 
 import re
-from collections import Counter
+from collections import Counter,defaultdict
 
 from app.ingestion.document_loader import PageDocument
 
@@ -55,22 +55,23 @@ class TextCleaner:
         self,
         pages: list[PageDocument]
     ) -> list[PageDocument]:
-        """Clean individual pages while preserving metadata."""
+        """Clean individual pages while preserving metadata and blocks."""
 
         cleaned_pages = []
 
-        for page in pages:
+        for page_index, page in enumerate(pages):
             cleaned_text = self.clean_text(page.text)
 
             cleaned_pages.append(
                 PageDocument(
                     text=cleaned_text,
-                    metadata=page.metadata.copy()
+                    metadata=page.metadata.copy(),
+                    blocks=page.blocks.copy()
                 )
             )
 
         return cleaned_pages
-
+    
     def is_important_content(self, line: str) -> bool:
         """Protect safety-critical and technical information."""
 
@@ -201,6 +202,121 @@ class TextCleaner:
                 PageDocument(
                     text=cleaned_text,
                     metadata=page.metadata.copy()
+                )
+            )
+
+        return cleaned_pages
+    def remove_repeated_layout_blocks(
+    self,
+    pages: list[PageDocument],
+    min_occurrences: int = 3,
+    boundary_ratio: float = 0.10
+) -> list[PageDocument]:
+
+        if not pages:
+            return []
+
+        candidates = defaultdict(set)
+
+        # Step 1: Find repeated boundary blocks
+        for page_index, page in enumerate(pages):
+
+            height = page.metadata["page_height"]
+
+            for block in page.blocks:
+
+                y0 = block.bbox[1]
+                y1 = block.bbox[3]
+
+                if y1 <= height * boundary_ratio:
+                    region = "top"
+
+                elif y0 >= height * (1 - boundary_ratio):
+                    region = "bottom"
+
+                else:
+                    continue
+
+                text = " ".join(block.text.split())
+
+                # Normalize leading page numbers
+                text = re.sub(r"^\d+\s+", "", text)
+
+                if text:
+                    candidates[(region, text)].add(page_index)
+
+        # Step 2: Identify safe removal candidates
+        
+        text_occurrences = defaultdict(set)
+
+        # Combine page occurrences across top and bottom regions
+        for (region, text), page_indexes in candidates.items():
+            text_occurrences[text].update(page_indexes)
+
+        removable = set()
+
+        for (region, text), page_indexes in candidates.items():
+
+            # Count occurrences regardless of region
+            if len(text_occurrences[text]) < min_occurrences:
+                continue
+
+            normalized = text.lower()
+
+            is_navigation = (
+                "back to content" in normalized
+                and "ordering code" in normalized
+            )
+
+            is_publication_date = normalized == "june 1999"
+
+            if is_navigation or is_publication_date:
+                removable.add((region, text))
+
+        # Step 3: Remove matching blocks
+        cleaned_pages = []
+
+        for page in pages:
+
+            height = page.metadata["page_height"]
+            remaining_blocks = []
+
+            for block in page.blocks:
+
+                y0 = block.bbox[1]
+                y1 = block.bbox[3]
+
+                if y1 <= height * boundary_ratio:
+                    region = "top"
+
+                elif y0 >= height * (1 - boundary_ratio):
+                    region = "bottom"
+
+                else:
+                    region = None
+
+                text = " ".join(block.text.split())
+                text = re.sub(r"^\d+\s+", "", text)
+
+                if (region, text) in removable:
+
+                
+
+                    continue
+
+                remaining_blocks.append(block)
+
+            cleaned_text = self.clean_text(
+                "\n".join(
+                    block.text for block in remaining_blocks
+                )
+            )
+
+            cleaned_pages.append(
+                PageDocument(
+                    text=cleaned_text,
+                    metadata=page.metadata.copy(),
+                    blocks=remaining_blocks
                 )
             )
 

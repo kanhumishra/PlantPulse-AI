@@ -1,0 +1,771 @@
+
+================================================================================
+PAGE 4
+================================================================================
+
+--- RAW EXTRACTED TEXT ---
+Legal information
+Warning notice system
+                  This manual contains notices you have to observe in order to ensure your personal safety, as well as to prevent
+                  damage to property. The notices referring to your personal safety are highlighted in the manual by a safety alert
+                  symbol, notices referring only to property damage have no safety alert symbol. These notices shown below are
+                  graded according to the degree of danger.
+                        DANGER
+                   indicates that death or severe personal injury will result if proper precautions are not taken.
+
+                        WARNING
+                   indicates that death or severe personal injury may result if proper precautions are not taken.
+
+                        CAUTION
+                   indicates that minor personal injury can result if proper precautions are not taken.
+
+                   NOTICE
+                   indicates that property damage can result if proper precautions are not taken.
+                  If more than one degree of danger is present, the warning notice representing the highest degree of danger will
+                  be used. A notice warning of injury to persons with a safety alert symbol may also include a warning relating to
+                  property damage.
+Qualified Personnel
+                  The product/system described in this documentation may be operated only by personnel qualified for the specific
+                  task in accordance with the relevant documentation, in particular its warning notices and safety instructions.
+                  Qualified personnel are those who, based on their training and experience, are capable of identifying risks and
+                  avoiding potential hazards when working with these products/systems.
+Proper use of Siemens products
+                  Note the following:
+                        WARNING
+                   Siemens products may only be used for the applications described in the catalog and in the relevant technical
+                   documentation. If products and components from other manufacturers are used, these must be recommended
+                   or approved by Siemens. Proper transport, storage, installation, assembly, commissioning, operation and
+                   maintenance are required to ensure that the products operate safely and without any problems. The permissible
+                   ambient conditions must be complied with. The information in the relevant documentation must be observed.
+Trademarks
+                  All names identified by ® are registered trademarks of Siemens AG. The remaining trademarks in this publication
+                  may be trademarks whose use by third parties for their own purposes could violate the rights of the owner.
+Disclaimer of Liability
+                  We have reviewed the contents of this publication to ensure consistency with the hardware and software
+                  described. Since variance cannot be precluded entirely, we cannot guarantee full consistency. However, the
+                  information in this publication is reviewed regularly and any necessary corrections are included in subsequent
+                  editions.
+
+
+
+
+
+
+
+                  Siemens AG                                        A5E32923362A                                                       Copyright © Siemens AG 2013 - 2015.
+                  Division Process Industries and Drives            Ⓟ 07/2015 Subject to change                                        All rights reserved
+                  Postfach 48 48
+                  90026 NÜRNBERG
+                  GERMANY
+
+--- CLEANED TEXT ---
+Legal information
+Warning notice system
+This manual contains notices you have to observe in order to ensure your personal safety, as well as to prevent
+damage to property. The notices referring to your personal safety are highlighted in the manual by a safety alert
+symbol, notices referring only to property damage have no safety alert symbol. These notices shown below are
+graded according to the degree of danger.
+DANGER
+indicates that death or severe personal injury will result if proper precautions are not taken.
+WARNING
+indicates that death or severe personal injury may result if proper precautions are not taken.
+CAUTION
+indicates that minor personal injury can result if proper precautions are not taken.
+NOTICE
+indicates that property damage can result if proper precautions are not taken.
+If more than one degree of danger is present, the warning notice representing the highest degree of danger will
+be used. A notice warning of injury to persons with a safety alert symbol may also include a warning relating to
+property damage.
+Qualified Personnel
+The product/system described in this documentation may be operated only by personnel qualified for the specific
+task in accordance with the relevant documentation, in particular its warning notices and safety instructions.
+Qualified personnel are those who, based on their training and experience, are capable of identifying risks and
+avoiding potential hazards when working with these products/systems.
+Proper use of Siemens products
+Note the following:
+WARNING
+Siemens products may only be used for the applications described in the catalog and in the relevant technical
+documentation. If products and components from other manufacturers are used, these must be recommended
+or approved by Siemens. Proper transport, storage, installation, assembly, commissioning, operation and
+maintenance are required to ensure that the products operate safely and without any problems. The permissible
+ambient conditions must be complied with. The information in the relevant documentation must be observed.
+Trademarks
+All names identified by ® are registered trademarks of Siemens AG. The remaining trademarks in this publication
+may be trademarks whose use by third parties for their own purposes could violate the rights of the owner.
+Disclaimer of Liability
+We have reviewed the contents of this publication to ensure consistency with the hardware and software
+described. Since variance cannot be precluded entirely, we cannot guarantee full consistency. However, the
+information in this publication is reviewed regularly and any necessary corrections are included in subsequent
+editions.
+A5E32923362A
+Ⓟ 07/2015 Subject to change
+Copyright © Siemens AG 2013 - 2015.
+All rights reserved
+Siemens AG
+Division Process Industries and Drives
+Postfach 48 48
+90026 NÜRNBERG
+GERMANY
+
+
+================================================================================
+PAGE 17
+================================================================================
+
+--- RAW EXTRACTED TEXT ---
+Safety information
+                                                                                                                                            1
+
+
+1.1                  General safety instructions
+
+                                DANGER
+                          Danger to life due to live parts and other energy sources
+
+                          Touching live parts can result in death or severe injury.
+                          •   Only work on electrical equipment if you are appropriately qualified.
+                          •   Always observe the country-specific safety rules for all work.
+                          Generally, six steps apply when establishing safety:
+                          1. Prepare for shutdown and notify all those who will be affected by the procedure.
+                          2. Disconnect the machine from the supply.
+                              –    Switch off the machine.
+                              –    Wait until the discharge time specified on the warning labels has elapsed.
+                              –    Check that it really is in a zero-voltage state, from phase conductor to phase
+                                   conductor and phase conductor to protective conductor.
+                              –    Check that every auxiliary circuit is de-energized.
+                              –    Ensure that the motors cannot move.
+                          3. Identify all other dangerous energy sources, e.g. compressed air, hydraulic systems, or
+                              water.
+                          4. Isolate or neutralize all hazardous energy sources by closing switches, grounding or
+                              short-circuiting or closing valves, for example.
+                          5. Take measures to prevent reconnection of the energy sources.
+                          6. Ensure that the correct machine is completely interlocked.
+                          After you have completed the work, restore the operational readiness by following the
+                          above steps in the reverse order.
+
+                                WARNING
+                          Danger to life through a hazardous voltage when connecting an unsuitable power supply
+
+                          In the event of a fault, touching live parts can result in death or severe injury.
+                          •   Only use power supplies that provide SELV (Safety Extra Low Voltage) or PELV
+                              (Protective Extra Low Voltage) output voltages for all connections and terminals of the
+                              electronics modules.
+
+
+
+
+
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A                                                                                                     17
+
+--- CLEANED TEXT ---
+Safety information
+1
+1.1
+General safety instructions
+DANGER
+Danger to life due to live parts and other energy sources
+Touching live parts can result in death or severe injury.
+• Only work on electrical equipment if you are appropriately qualified.
+• Always observe the country-specific safety rules for all work.
+Generally, six steps apply when establishing safety:
+1. Prepare for shutdown and notify all those who will be affected by the procedure.
+2. Disconnect the machine from the supply.
+– Switch off the machine.
+– Wait until the discharge time specified on the warning labels has elapsed.
+– Check that it really is in a zero-voltage state, from phase conductor to phase
+conductor and phase conductor to protective conductor.
+– Check that every auxiliary circuit is de-energized.
+– Ensure that the motors cannot move.
+3. Identify all other dangerous energy sources, e.g. compressed air, hydraulic systems, or
+water.
+4. Isolate or neutralize all hazardous energy sources by closing switches, grounding or
+short-circuiting or closing valves, for example.
+5. Take measures to prevent reconnection of the energy sources.
+6. Ensure that the correct machine is completely interlocked.
+After you have completed the work, restore the operational readiness by following the
+above steps in the reverse order.
+WARNING
+Danger to life through a hazardous voltage when connecting an unsuitable power supply
+In the event of a fault, touching live parts can result in death or severe injury.
+• Only use power supplies that provide SELV (Safety Extra Low Voltage) or PELV
+(Protective Extra Low Voltage) output voltages for all connections and terminals of the
+electronics modules.
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A
+17
+
+
+================================================================================
+PAGE 31
+================================================================================
+
+--- RAW EXTRACTED TEXT ---
+Device overview
+                                                                                                                                                2.5 Type plate
+
+
+Type plate specifications (from type plate above)
+
+   Position                 Specification                        Value                                             Explanation
+                                  Input                        3-phase             Three-phase connection
+       ①
+                                                             380 - 480 V           Rated input voltage
+                                                              50 - 60 Hz           Mains frequency
+                                                                 750 A             Rated input current
+                                Output                         3-phase             Three-phase connection
+       ②
+                                                               0 - 480 V           Rated output voltage
+                                                              0 - 100 Hz           Output frequency
+                                                                 735 A             Rated output current
+                        Temperature range                   +0 ... +40 °C          Ambient temperature range within which the enclosed drive
+       ③
+                                                                                   can operate under 100% load
+                       Degree of protection                       IP20             Degree of protection
+       ④
+
+                    Short-circuit current rating                 65 kA             Short-circuit current rating
+       ⑤
+
+                          Pulse frequency                        2 kHz             Rated pulse frequency
+       ⑥
+
+                              Duty class                            I              I: Duty class I according to EN 60146-1-1 = 100% (continu-
+       ⑦
+                              load class                                           ously)
+                                                                                   (with the specified current values, the cabinet unit can oper-
+                                                                                   ate continuously under 100% load)
+                          Cooling method                           AF              A: Cooling medium: air
+       ⑧
+                                                                                   F: Circulation method: forced cooling, drive unit (fan) in the
+                                                                                   device
+                                Weight                          656 kg             Weight of the enclosed drive
+       ⑨
+
+                                Output                          400 kW             Rated power
+       ⑩
+                                 power
+
+
+Date of manufacture
+
+                            The date of manufacture can be determined as follows:
+
+                            Table 2- 1         Production year and month
+
+                                Letter/number              Year of manufacture                    Letter/number                 Month of manufacture
+                                        D                            2013                              1 ... 9                  January to September
+                                        E                            2014                                 O                              October
+                                         F                           2015                                 N                             November
+                                        H                            2016                                 D                             December
+                                         J                           2017
+                                        K                            2018
+                                         L                           2019
+                                        M                            2020
+
+
+
+
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A                                                                                                                    31
+
+--- CLEANED TEXT ---
+Device overview
+
+2.5 Type plate
+Type plate specifications (from type plate above)
+Position
+Specification
+Value
+Explanation
+①
+Input
+3-phase
+380 - 480 V
+50 - 60 Hz
+750 A
+Three-phase connection
+Rated input voltage
+Mains frequency
+Rated input current
+②
+Output
+3-phase
+0 - 480 V
+0 - 100 Hz
+735 A
+Three-phase connection
+Rated output voltage
+Output frequency
+Rated output current
+③
+Temperature range
++0... +40 °C
+Ambient temperature range within which the enclosed drive
+can operate under 100% load
+IP20
+Degree of protection
+④
+Degree of protection
+65 kA
+Short-circuit current rating
+⑤
+Short-circuit current rating
+2 kHz
+Rated pulse frequency
+⑥
+Pulse frequency
+⑦
+Duty class
+load class
+I
+I: Duty class I according to EN 60146-1-1 = 100% (continu-
+ously)
+(with the specified current values, the cabinet unit can oper-
+ate continuously under 100% load)
+⑧
+Cooling method
+AF
+A: Cooling medium: air
+F: Circulation method: forced cooling, drive unit (fan) in the
+device
+656 kg
+Weight of the enclosed drive
+⑨
+Weight
+400 kW
+Rated power
+⑩
+Output
+power
+Date of manufacture
+The date of manufacture can be determined as follows:
+Table 2- 1
+Production year and month
+Letter/number
+Year of manufacture
+
+Letter/number
+Month of manufacture
+D
+2013
+
+1... 9
+January to September
+E
+2014
+
+O
+October
+F
+2015
+
+N
+November
+H
+2016
+
+D
+December
+J
+2017
+K
+2018
+L
+2019
+M
+2020
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A
+31
+
+
+================================================================================
+PAGE 75
+================================================================================
+
+--- RAW EXTRACTED TEXT ---
+Electrical installation
+                                                                                                                                                             4.8 Signal connections
+
+Figure 4-9            CU230P-2 PN connection example
+
+Digital inputs
+
+Table 4- 6            Digital inputs
+        Pin                      Designation 1)                                                                          Technical data
+5                     DI 0                                           Voltage: 24 VDC
+                                                                     Maximum current consumption: 15 mA
+6                     DI 1
+                                                                     Potential separation: The reference potential is terminal 69
+7                     DI 2
+                                                                     Switching level
+8                     DI 3
+                                                                     0 -> 1: +11 V
+16                    DI 4                                           1 -> 0: +5 V
+17                    DI 5
+69                    DI COM                                         Reference potential for DI 0 ... 5
+Max. connectable cross-section: 1.5 mm²
+1)   DI: Digital input; DI COM: Ground reference
+
+Digital outputs
+
+Table 4- 7            Digital outputs
+
+        Pin                      Designation 1)                                                                          Technical data
+18                    DO 0 NC                                        Contact type: Changeover contact
+19                    DO 0 NO                                        Max. switching voltage: 250 VAC, 30 VDC
+20                    DO 0 COM                                       Max. switching current:
+                                                                     - at 250 VAC: 2 A
+                                                                     - at 30 VDC: 5 A
+21                    DO 1 NO                                        Contact type: Normally-open contact
+                                                                     Max. switching voltage: 30 VDC
+22                    DO 1 COM
+                                                                     Max. switching current: at 30 VDC: 0.5 A
+23                    DO 2 NC                                        Contact type: Changeover contact
+24                    DO 2 NO                                        Max. switching voltage: 250 VAC, 30 VDC
+25                    DO 2 COM                                       Max. switching current:
+                                                                     - at 250 VAC: 2 A
+                                                                     - at 30 VDC: 5 A
+Max. connectable cross-section: 2.5 mm²
+1)   DO: Digital output; NO: Normally-open contact; NC: Normally-closed contact; COM: mid-position contact
+
+
+
+
+
+
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A                                                                                                                                                    75
+
+--- CLEANED TEXT ---
+Electrical installation
+
+4.8 Signal connections
+Figure 4-9
+CU230P-2 PN connection example
+Digital inputs
+Table 4- 6
+Digital inputs
+Pin
+Designation 1)
+Technical data
+6
+DI 1
+5
+DI 0
+Voltage: 24 VDC
+Maximum current consumption: 15 mA
+Potential separation: The reference potential is terminal 69
+7
+DI 2
+8
+DI 3
+Switching level
+0 -> 1: +11 V
+1 -> 0: +5 V
+16
+DI 4
+17
+DI 5
+69
+DI COM
+Reference potential for DI 0... 5
+Max. connectable cross-section: 1.5 mm²
+1) DI: Digital input; DI COM: Ground reference
+Digital outputs
+Table 4- 7
+Digital outputs
+Pin
+Designation 1)
+Technical data
+18
+DO 0 NC
+Contact type: Changeover contact
+Max. switching voltage: 250 VAC, 30 VDC
+19
+DO 0 NO
+20
+DO 0 COM
+Max. switching current:
+- at 250 VAC: 2 A
+- at 30 VDC: 5 A
+21
+DO 1 NO
+Contact type: Normally-open contact
+Max. switching voltage: 30 VDC
+Max. switching current: at 30 VDC: 0.5 A
+22
+DO 1 COM
+23
+DO 2 NC
+Contact type: Changeover contact
+Max. switching voltage: 250 VAC, 30 VDC
+24
+DO 2 NO
+25
+DO 2 COM
+Max. switching current:
+- at 250 VAC: 2 A
+- at 30 VDC: 5 A
+Max. connectable cross-section: 2.5 mm²
+1) DO: Digital output; NO: Normally-open contact; NC: Normally-closed contact; COM: mid-position contact
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A
+75
+
+
+================================================================================
+PAGE 509
+================================================================================
+
+--- RAW EXTRACTED TEXT ---
+Technical specifications
+                                                                                                                                     11.3 Technical specifications
+
+
+Table 11- 4         Type A, 3-phase 380 ... 480 VAC, Part 2
+
+                         Article number                                   6SL3710-         1PE33-7AA0                    1PE34-6AA0                    1PE35-8AA0
+Rated power
+- For IL at 50 Hz 400 V 1)                                               kW                200                           250                           315
+- For IL at 60 Hz 460 V 2)                                               hp                250                           300                           400
+- For IH at 50 Hz 400 V 1)                                               kW                160                           200                           250
+- For IH at 60 Hz 460 V 2)                                               hp                200                           200                           300
+Output current
+- Rated current IN (400 V ±10%)                                          A                 370                           460                           585
+- Rated current IN (480 V ±10%)                                          A                 308                           369                           487
+- Base load current IL (400 V ±10%) 3)                                   A                 360                           450                           570
+- Base load current IL (480 V ±10%) 3)                                   A                 302                           361                           477
+- Base load current IH (400 V ±10%) 4)                                   A                 296                           368                           468
+- Base load current IH (480 V ±10%) 4)                                   A                 247                           295                           390
+Input current
+- Rated input current (400 V ±10%) 5                                     A                 375                           469                           597
+- Rated input current (480 V ±10%) 5                                     A                 314                           376                           497
+- Base load current IL (400 V ±10%) 3)                                   A                 365                           459                           585
+- Base load current IL (480 V ±10%) 3)                                   A                 308                           368                           486
+- Base load current IH (400 V ±10%) 4)                                   A                 300                           375                           477
+- Base load current IH (480 V ±10%) 4)                                   A                 251                           301                           397
+- Input current, max.                                                    A                 493                           620                           785
+- Power requirement for the 24 V DC auxiliary                            A                 1.0                           1.0                           1.0
+   supply
+Supply voltages
+- Line voltage                                                           VACrms               380 V 3 AC -10 % to 480 V 3 AC +10 % (-15 % < 1 min)
+- Line frequency                                                         Hz                                                   47 to 63 Hz
+- Electronics power supply                                               VDC                                               24 (20.4 to 28.8)
+Power loss, for IN and 40°C                                              kW                5.681                         6.376                         8.478
+Coolant requirements                                                     m3/s              0.21                          0.21                          0.6
+Sound pressure level LpA                                                 dB(A)             66/66                         66/66                         69/69
+(1 m) at 50/60 Hz
+Line connection
+- Recommended: IEC 6)                                                    mm2               2 x 120                       2 x 185                       2 x 240
+- maximum: IEC                                                           mm2               2 x 240                       2 x 240                       4 x 240
+- Fixing screw                                                                             M12                           M12                           M12
+Motor connection
+- Recommended: IEC 6)                                                    mm2               2 x 95                        2 x 150                       2 x 185
+- maximum: IEC                                                           mm2               2 x 240                       2 x 240                       4 x 240
+- Fixing screw 7)                                                                          M12 x 40                      M12 x 40                      M12 x 40
+Maximum protective conductor connection
+- maximum: IEC                                                           mm2               3 x 240                       3 x 240                       6x 240
+Fixing screw                                                                               M12                           M12                           M12
+Motor cable length, max.
+- compliant with categories C2 and C3 accord-                            m                 100                           100                           100
+ing to EN 61800-3, shielded
+- non-compliant with the limit values for interfer-                      m                 200                           200                           200
+ence and without output choke or dv/dt filter,
+unshielded
+
+
+
+
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A                                                                                                                                 509
+
+--- CLEANED TEXT ---
+Technical specifications
+
+11.3 Technical specifications
+Table 11- 4
+Type A, 3-phase 380... 480 VAC, Part 2
+Article number
+6SL3710- 1PE33-7AA0
+1PE34-6AA0
+1PE35-8AA0
+Rated power
+- For IL at 50 Hz 400 V 1)
+- For IL at 60 Hz 460 V 2)
+- For IH at 50 Hz 400 V 1)
+- For IH at 60 Hz 460 V 2)
+kW
+hp
+kW
+hp
+200
+250
+160
+200
+250
+300
+200
+200
+315
+400
+250
+300
+Output current
+- Rated current IN (400 V ±10%)
+- Rated current IN (480 V ±10%)
+- Base load current IL (400 V ±10%) 3)
+- Base load current IL (480 V ±10%) 3)
+- Base load current IH (400 V ±10%) 4)
+- Base load current IH (480 V ±10%) 4)
+A
+A
+A
+A
+A
+A
+370
+308
+360
+302
+296
+247
+460
+369
+450
+361
+368
+295
+585
+487
+570
+477
+468
+390
+597
+497
+585
+486
+477
+397
+785
+1.0
+469
+376
+459
+368
+375
+301
+620
+1.0
+375
+314
+365
+308
+300
+251
+493
+1.0
+A
+A
+A
+A
+A
+A
+A
+A
+Input current
+- Rated input current (400 V ±10%) 5
+- Rated input current (480 V ±10%) 5
+- Base load current IL (400 V ±10%) 3)
+- Base load current IL (480 V ±10%) 3)
+- Base load current IH (400 V ±10%) 4)
+- Base load current IH (480 V ±10%) 4)
+- Input current, max.
+- Power requirement for the 24 V DC auxiliary
+supply
+Supply voltages
+- Line voltage
+- Line frequency
+- Electronics power supply
+VACrms
+Hz
+VDC
+380 V 3 AC -10 % to 480 V 3 AC +10 % (-15 % < 1 min)
+47 to 63 Hz
+24 (20.4 to 28.8)
+Power loss, for IN and 40°C
+kW
+5.681
+6.376
+8.478
+Coolant requirements
+m3/s
+0.21
+0.21
+0.6
+dB(A)
+66/66
+66/66
+69/69
+Sound pressure level LpA
+(1 m) at 50/60 Hz
+mm2
+mm2
+Line connection
+- Recommended: IEC 6)
+- maximum: IEC
+- Fixing screw
+2 x 120
+2 x 240
+M12
+2 x 185
+2 x 240
+M12
+2 x 240
+4 x 240
+M12
+mm2
+mm2
+Motor connection
+- Recommended: IEC 6)
+- maximum: IEC
+- Fixing screw 7)
+2 x 95
+2 x 240
+M12 x 40
+2 x 150
+2 x 240
+M12 x 40
+2 x 185
+4 x 240
+M12 x 40
+mm2
+Maximum protective conductor connection
+- maximum: IEC
+Fixing screw
+3 x 240
+M12
+3 x 240
+M12
+6x 240
+M12
+Motor cable length, max.
+m
+100
+100
+100
+- compliant with categories C2 and C3 accord-
+ing to EN 61800-3, shielded
+m
+200
+200
+200
+- non-compliant with the limit values for interfer-
+ence and without output choke or dv/dt filter,
+unshielded
+Inverter cabinet units
+Operating Instructions, 06/2015, A5E32923362A
+509
+

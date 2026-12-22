@@ -1,16 +1,25 @@
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
-from typing import List
+from typing import List, Any
 import hashlib
 
 import pymupdf
 
 
 @dataclass
+class TextBlock:
+    text: str
+    bbox: tuple[float, float, float, float]
+    block_number: int
+    block_type: int
+
+
+@dataclass
 class PageDocument:
     text: str
     metadata: dict
+    blocks: list[TextBlock] = field(default_factory=list)
 
 
 @dataclass
@@ -19,7 +28,7 @@ class IngestionResult:
     document_id: str
     total_pages: int
     warnings: List[str]
-
+    tables: list[Any] = field(default_factory=list)
 
 class PDFLoader:
 
@@ -86,13 +95,42 @@ class PDFLoader:
 
                 for page_index, page in enumerate(pdf):
 
-                    # Extract text while preserving reading order
+                    # Extract complete page text
                     text = page.get_text(
                         "text",
                         sort=True
                     ).strip()
 
                     page_number = page_index + 1
+
+                    # Extract individual text blocks and coordinates
+                    blocks = []
+
+                    for block in page.get_text(
+                        "blocks",
+                        sort=True
+                    ):
+
+                        if len(block) < 5:
+                            continue
+
+                        x0, y0, x1, y1, block_text = block[:5]
+
+                        if not block_text.strip():
+                            continue
+
+                        blocks.append(
+                            TextBlock(
+                                text=block_text.strip(),
+                                bbox=(x0, y0, x1, y1),
+                                block_number=(
+                                    block[5] if len(block) > 5 else -1
+                                ),
+                                block_type=(
+                                    block[6] if len(block) > 6 else 0
+                                )
+                            )
+                        )
 
                     # Detect pages that may require OCR
                     if len(text) < self.OCR_THRESHOLD:
@@ -115,8 +153,13 @@ class PDFLoader:
                             "page_number": page_number,
                             "total_pages": total_pages,
                             "document_type": "unknown",
-                            "extraction_status": extraction_status
-                        }
+                            "extraction_status": extraction_status,
+
+                            # New page layout information
+                            "page_width": page.rect.width,
+                            "page_height": page.rect.height
+                        },
+                        blocks=blocks
                     )
 
                     pages.append(page_document)
